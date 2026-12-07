@@ -1,0 +1,6 @@
+* Another page
+
+  Also with some text.
+
+  And a [[file:index.org][link back to the startpage]].
+  
